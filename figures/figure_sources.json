@@ -1,0 +1,273 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "sources": [
+      "阶段1-Eurostat事故趋同/feasibility_convergence.json",
+      "阶段2-Eurostat事故趋同/results.json"
+    ],
+    "values": {
+      "n_countries": 31,
+      "years": [
+        2008,
+        2024
+      ],
+      "cells_per_indicator": 527,
+      "published_cells_per_indicator": 515,
+      "missing_per_indicator": 12,
+      "zero_cells_excluded": 5,
+      "zero_fatal": 4,
+      "zero_nonfatal": 1,
+      "balanced_panel_n": 28,
+      "beta_n": 28,
+      "baseline_tertile_n": 29,
+      "break_flags": {
+        "fatal": 44,
+        "nonfatal": 42
+      },
+      "provisional_flags": 1
+    }
+  },
+  "Figure2": {
+    "sources": [
+      "阶段2-Eurostat事故趋同/results.json"
+    ],
+    "measures": [
+      "cv",
+      "theil",
+      "sd_log"
+    ],
+    "values": {
+      "fatal": {
+        "2008": {
+          "cv": 0.501,
+          "theil": 0.1216,
+          "sd_log": 0.5477
+        },
+        "2024": {
+          "cv": 0.481,
+          "theil": 0.1156,
+          "sd_log": 0.5345
+        },
+        "trends": {
+          "Coefficient of variation (CV)": {
+            "slope": -0.00018,
+            "se": 0.00138,
+            "p": 0.89844,
+            "r2": 0.001,
+            "n": 17
+          },
+          "Theil index": {
+            "slope": 2e-05,
+            "se": 0.00066,
+            "p": 0.97832,
+            "r2": 0.0,
+            "n": 17
+          },
+          "Log-scale SD": {
+            "slope": 0.00036,
+            "se": 0.00207,
+            "p": 0.86312,
+            "r2": 0.002,
+            "n": 17
+          }
+        }
+      },
+      "nonfatal": {
+        "2008": {
+          "cv": 0.661,
+          "theil": 0.2431,
+          "sd_log": 1.0392
+        },
+        "2024": {
+          "cv": 0.72,
+          "theil": 0.2653,
+          "sd_log": 0.9656
+        },
+        "trends": {
+          "Coefficient of variation (CV)": {
+            "slope": 0.00708,
+            "se": 0.00144,
+            "p": 0.00019,
+            "r2": 0.616,
+            "n": 17
+          },
+          "Theil index": {
+            "slope": 0.00282,
+            "se": 0.00077,
+            "p": 0.00234,
+            "r2": 0.471,
+            "n": 17
+          },
+          "Log-scale SD": {
+            "slope": -0.00474,
+            "se": 0.00201,
+            "p": 0.03237,
+            "r2": 0.27,
+            "n": 17
+          }
+        }
+      }
+    }
+  },
+  "Figure3": {
+    "sources": [
+      "阶段2-Eurostat事故趋同/results.json"
+    ],
+    "values": {
+      "fatal": {
+        "2008": {
+          "n": 29,
+          "total": 0.1216,
+          "between": 0.094,
+          "within": 0.0276,
+          "between_share_pct": 77.3
+        },
+        "2024": {
+          "n": 28,
+          "total": 0.1158,
+          "between": 0.0225,
+          "within": 0.0933,
+          "between_share_pct": 19.4
+        },
+        "trend": {
+          "between": {
+            "slope": -0.00343,
+            "se": 0.00057,
+            "p": 2e-05,
+            "r2": 0.71,
+            "n": 17
+          },
+          "within": {
+            "slope": 0.0031,
+            "se": 0.00107,
+            "p": 0.0112,
+            "r2": 0.358,
+            "n": 17
+          },
+          "total": {
+            "slope": -0.00033,
+            "se": 0.00066,
+            "p": 0.62274,
+            "r2": 0.017,
+            "n": 17
+          }
+        },
+        "n_years": 17
+      },
+      "nonfatal": {
+        "2008": {
+          "n": 29,
+          "total": 0.2431,
+          "between": 0.1924,
+          "within": 0.0507,
+          "between_share_pct": 79.1
+        },
+        "2024": {
+          "n": 28,
+          "total": 0.2628,
+          "between": 0.1338,
+          "within": 0.129,
+          "between_share_pct": 50.9
+        },
+        "trend": {
+          "between": {
+            "slope": -0.00284,
+            "se": 0.00066,
+            "p": 0.0006,
+            "r2": 0.555,
+            "n": 17
+          },
+          "within": {
+            "slope": 0.00561,
+            "se": 0.00071,
+            "p": 0.0,
+            "r2": 0.804,
+            "n": 17
+          },
+          "total": {
+            "slope": 0.00277,
+            "se": 0.00073,
+            "p": 0.00181,
+            "r2": 0.488,
+            "n": 17
+          }
+        },
+        "n_years": 17
+      }
+    }
+  },
+  "Figure4": {
+    "sources": [
+      "阶段2-Eurostat事故趋同/results.json",
+      "阶段2-Eurostat事故趋同/accident_rates_panel.csv",
+      "阶段2-Eurostat事故趋同/country_groups.csv"
+    ],
+    "values": {
+      "fatal": {
+        "tertiles": {
+          "low": {
+            "n": 9,
+            "mean_r2008": 1.7,
+            "mean_r2024": 1.25,
+            "pct_change": -26.6,
+            "mean_log_change": -0.499
+          },
+          "mid": {
+            "n": 9,
+            "mean_r2008": 3.08,
+            "mean_r2024": 1.56,
+            "pct_change": -49.4,
+            "mean_log_change": -0.71
+          },
+          "high": {
+            "n": 10,
+            "mean_r2008": 4.83,
+            "mean_r2024": 2.08,
+            "pct_change": -56.9,
+            "mean_log_change": -0.888
+          }
+        },
+        "beta": {
+          "slope": -0.3077,
+          "se": 0.1791,
+          "p": 0.0976,
+          "r2": 0.102
+        },
+        "n_beta": 28
+      },
+      "nonfatal": {
+        "tertiles": {
+          "low": {
+            "n": 10,
+            "mean_r2008": 485.51,
+            "mean_r2024": 415.56,
+            "pct_change": -14.4,
+            "mean_log_change": -0.159
+          },
+          "mid": {
+            "n": 8,
+            "mean_r2008": 1791.73,
+            "mean_r2024": 1042.42,
+            "pct_change": -41.8,
+            "mean_log_change": -0.755
+          },
+          "high": {
+            "n": 10,
+            "mean_r2008": 2869.46,
+            "mean_r2024": 1629.52,
+            "pct_change": -43.2,
+            "mean_log_change": -0.619
+          }
+        },
+        "beta": {
+          "slope": -0.1839,
+          "se": 0.0862,
+          "p": 0.0425,
+          "r2": 0.149
+        },
+        "n_beta": 28
+      }
+    }
+  }
+}
